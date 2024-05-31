@@ -28,3 +28,13 @@ top, right , bottom , left -> applicable
 
 
 Positioned relative to this parent , no parent ? positioned relative to HTML element
+
+ `   span {`
+        `&:first-child {`
+            `font-weight: bold;`
+        `}`
+
+        `&:last-child {`
+            `font-size: 14px;`
+        `}`
+    `}`
