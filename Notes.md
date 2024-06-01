@@ -7,6 +7,8 @@ https://www.youtube.com/@slayingthedragon
 
 # CSS
 
+For scss - @import "../../styles/variables.scss";
+
 ## Flex box 
 
 ### flex - row ( default )
